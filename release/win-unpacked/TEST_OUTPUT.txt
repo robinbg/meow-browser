@@ -1,0 +1,3 @@
+CWD: H:\meow-agent\meow-browser\release\win-unpacked
+Script ran!
+Window created!

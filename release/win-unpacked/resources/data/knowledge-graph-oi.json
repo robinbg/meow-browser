@@ -1,0 +1,171 @@
+{
+  "name": "OI知识图谱",
+  "description": "全国青少年信息学奥林匹克竞赛（NOI）知识体系",
+  "levels": {
+    "entry": {
+      "name": "入门级",
+      "difficulty": [1, 2, 3],
+      "categories": {
+        "basic_knowledge": {
+          "name": "基础知识与编程环境",
+          "topics": [
+            {"id": "oi_basic_01", "name": "计算机基本构成", "level": 1},
+            {"id": "oi_basic_02", "name": "操作系统概念", "level": 1},
+            {"id": "oi_basic_03", "name": "编程环境使用", "level": 1},
+            {"id": "oi_basic_04", "name": "编译命令g++", "level": 1}
+          ]
+        },
+        "cpp_programming": {
+          "name": "C++程序设计",
+          "topics": [
+            {"id": "oi_cpp_01", "name": "基本数据类型", "level": 1, "keywords": ["int", "long long", "double", "char", "bool"]},
+            {"id": "oi_cpp_02", "name": "输入输出语句", "level": 2, "keywords": ["cin", "cout", "scanf", "printf"]},
+            {"id": "oi_cpp_03", "name": "基本运算", "level": 1, "keywords": ["算术运算", "关系运算", "逻辑运算", "位运算"]},
+            {"id": "oi_cpp_04", "name": "结构化程序设计", "level": 1, "keywords": ["if", "else", "for", "while"]},
+            {"id": "oi_cpp_05", "name": "数组", "level": 1, "keywords": ["数组", "下标", "二维数组"]},
+            {"id": "oi_cpp_06", "name": "字符串处理", "level": 2, "keywords": ["字符数组", "string", "strlen", "strcmp"]},
+            {"id": "oi_cpp_07", "name": "函数与递归", "level": 2, "keywords": ["函数定义", "递归", "引用参数"]},
+            {"id": "oi_cpp_08", "name": "结构体", "level": 3, "keywords": ["struct", "成员访问"]},
+            {"id": "oi_cpp_09", "name": "指针与引用", "level": 4, "keywords": ["指针", "引用", "地址"]},
+            {"id": "oi_cpp_10", "name": "STL模板", "level": 3, "keywords": ["vector", "stack", "queue", "sort", "swap"]}
+          ]
+        },
+        "data_structures": {
+          "name": "数据结构",
+          "topics": [
+            {"id": "oi_ds_01", "name": "链表", "level": 3, "keywords": ["单链表", "双向链表", "循环链表"]},
+            {"id": "oi_ds_02", "name": "栈", "level": 3, "keywords": ["栈", "push", "pop", "top"]},
+            {"id": "oi_ds_03", "name": "队列", "level": 3, "keywords": ["队列", "入队", "出队"]},
+            {"id": "oi_ds_04", "name": "二叉树", "level": 4, "keywords": ["二叉树", "前序", "中序", "后序", "遍历"]},
+            {"id": "oi_ds_05", "name": "完全二叉树", "level": 4, "keywords": ["完全二叉树", "堆"]},
+            {"id": "oi_ds_06", "name": "哈夫曼树", "level": 4, "keywords": ["哈夫曼树", "编码"]},
+            {"id": "oi_ds_07", "name": "二叉搜索树", "level": 4, "keywords": ["BST", "查找"]},
+            {"id": "oi_ds_08", "name": "图的表示", "level": 4, "keywords": ["邻接矩阵", "邻接表"]}
+          ]
+        },
+        "algorithms": {
+          "name": "算法",
+          "topics": [
+            {"id": "oi_algo_01", "name": "枚举法", "level": 1, "keywords": ["暴力枚举", "遍历"]},
+            {"id": "oi_algo_02", "name": "模拟法", "level": 1, "keywords": ["模拟", "按步骤"]},
+            {"id": "oi_algo_03", "name": "贪心法", "level": 3, "keywords": ["贪心", "局部最优"]},
+            {"id": "oi_algo_04", "name": "递推法", "level": 3, "keywords": ["递推", "前后关系"]},
+            {"id": "oi_algo_05", "name": "递归法", "level": 4, "keywords": ["递归", "分治"]},
+            {"id": "oi_algo_06", "name": "二分法", "level": 4, "keywords": ["二分查找", "折半"]},
+            {"id": "oi_algo_07", "name": "前缀和", "level": 3, "keywords": ["前缀和", "区间求和"]},
+            {"id": "oi_algo_08", "name": "差分", "level": 4, "keywords": ["差分", "区间修改"]},
+            {"id": "oi_algo_09", "name": "高精度运算", "level": 4, "keywords": ["高精度加法", "高精度乘法"]},
+            {"id": "oi_algo_10", "name": "排序算法", "level": 3, "keywords": ["冒泡排序", "选择排序", "插入排序", "计数排序"]},
+            {"id": "oi_algo_11", "name": "深度优先搜索", "level": 3, "keywords": ["DFS", "回溯"]},
+            {"id": "oi_algo_12", "name": "广度优先搜索", "level": 3, "keywords": ["BFS", "队列"]},
+            {"id": "oi_algo_13", "name": "图的遍历", "level": 4, "keywords": ["DFS遍历", "BFS遍历"]},
+            {"id": "oi_algo_14", "name": "洪水算法", "level": 5, "keywords": ["Flood Fill", "连通块"]},
+            {"id": "oi_algo_15", "name": "一维动态规划", "level": 4, "keywords": ["DP", "状态", "转移"]},
+            {"id": "oi_algo_16", "name": "背包动态规划", "level": 5, "keywords": ["背包问题", "0-1背包", "完全背包"]}
+          ]
+        },
+        "mathematics": {
+          "name": "数学与其他",
+          "topics": [
+            {"id": "oi_math_01", "name": "进制转换", "level": 1, "keywords": ["二进制", "十进制", "十六进制"]},
+            {"id": "oi_math_02", "name": "初等代数", "level": 1, "keywords": ["代数", "方程"]},
+            {"id": "oi_math_03", "name": "初等几何", "level": 1, "keywords": ["几何", "面积", "周长"]},
+            {"id": "oi_math_04", "name": "整除与质数", "level": 3, "keywords": ["整除", "质数", "因数", "倍数"]},
+            {"id": "oi_math_05", "name": "模运算", "level": 3, "keywords": ["取模", "余数"]},
+            {"id": "oi_math_06", "name": "欧几里得算法", "level": 3, "keywords": ["GCD", "最大公约数"]},
+            {"id": "oi_math_07", "name": "集合与排列组合", "level": 2, "keywords": ["集合", "排列", "组合"]}
+          ]
+        }
+      }
+    },
+    "improvement": {
+      "name": "提高级",
+      "difficulty": [4, 5, 6, 7],
+      "categories": {
+        "advanced_cpp": {
+          "name": "高级C++",
+          "topics": [
+            {"id": "oi_adv_cpp_01", "name": "类与对象", "level": 6, "keywords": ["class", "成员函数", "运算符重载"]},
+            {"id": "oi_adv_cpp_02", "name": "高级STL", "level": 5, "keywords": ["set", "map", "priority_queue", "deque", "bitset"]}
+          ]
+        },
+        "advanced_ds": {
+          "name": "高级数据结构",
+          "topics": [
+            {"id": "oi_adv_ds_01", "name": "并查集", "level": 5, "keywords": ["并查集", "路径压缩"]},
+            {"id": "oi_adv_ds_02", "name": "优先队列与堆", "level": 6, "keywords": ["优先队列", "堆", "大根堆", "小根堆"]},
+            {"id": "oi_adv_ds_03", "name": "ST表", "level": 6, "keywords": ["ST表", "RMQ", "倍增"]},
+            {"id": "oi_adv_ds_04", "name": "线段树", "level": 7, "keywords": ["线段树", "区间修改", "懒标记"]},
+            {"id": "oi_adv_ds_05", "name": "树状数组", "level": 6, "keywords": ["树状数组", "BIT", "单点修改"]},
+            {"id": "oi_adv_ds_06", "name": "哈希表", "level": 5, "keywords": ["哈希", "哈希冲突", "拉链法"]}
+          ]
+        },
+        "advanced_algo": {
+          "name": "高级算法",
+          "topics": [
+            {"id": "oi_adv_algo_01", "name": "复杂度分析", "level": 6, "keywords": ["时间复杂度", "空间复杂度", "大O"]},
+            {"id": "oi_adv_algo_02", "name": "离散化", "level": 6, "keywords": ["离散化", "坐标压缩"]},
+            {"id": "oi_adv_algo_03", "name": "分治算法", "level": 6, "keywords": ["分治", "归并"]},
+            {"id": "oi_adv_algo_04", "name": "高级排序", "level": 5, "keywords": ["归并排序", "快速排序", "堆排序"]},
+            {"id": "oi_adv_algo_05", "name": "KMP算法", "level": 6, "keywords": ["KMP", "字符串匹配", "next数组"]},
+            {"id": "oi_adv_algo_06", "name": "搜索剪枝", "level": 6, "keywords": ["剪枝", "优化搜索"]},
+            {"id": "oi_adv_algo_07", "name": "最小生成树", "level": 6, "keywords": ["Prim", "Kruskal", "MST"]},
+            {"id": "oi_adv_algo_08", "name": "最短路算法", "level": 6, "keywords": ["Dijkstra", "SPFA", "Bellman-Ford", "Floyd"]},
+            {"id": "oi_adv_algo_09", "name": "拓扑排序", "level": 6, "keywords": ["拓扑排序", "DAG", "入度"]},
+            {"id": "oi_adv_algo_10", "name": "强连通分量", "level": 7, "keywords": ["Tarjan", "SCC", "强连通"]},
+            {"id": "oi_adv_algo_11", "name": "割点与割边", "level": 7, "keywords": ["割点", "割边", "桥"]},
+            {"id": "oi_adv_algo_12", "name": "树的性质", "level": 6, "keywords": ["树的重心", "直径", "LCA"]},
+            {"id": "oi_adv_algo_13", "name": "多维动态规划", "level": 6, "keywords": ["二维DP", "三维DP"]},
+            {"id": "oi_adv_algo_14", "name": "状态压缩DP", "level": 6, "keywords": ["状压DP", "位运算状态"]}
+          ]
+        },
+        "advanced_math": {
+          "name": "高级数学",
+          "topics": [
+            {"id": "oi_adv_math_01", "name": "同余与逆元", "level": 7, "keywords": ["同余", "逆元", "费马小定理"]},
+            {"id": "oi_adv_math_02", "name": "扩展欧几里得", "level": 7, "keywords": ["扩展GCD", "裴蜀定理"]},
+            {"id": "oi_adv_math_03", "name": "矩阵运算", "level": 6, "keywords": ["矩阵乘法", "矩阵快速幂"]},
+            {"id": "oi_adv_math_04", "name": "高斯消元", "level": 7, "keywords": ["高斯消元", "线性方程组"]}
+          ]
+        }
+      }
+    },
+    "noi": {
+      "name": "NOI级",
+      "difficulty": [8, 9, 10],
+      "categories": {
+        "expert_ds": {
+          "name": "专家级数据结构",
+          "topics": [
+            {"id": "oi_expert_ds_01", "name": "树链剖分", "level": 8, "keywords": ["树链剖分", "重链"]},
+            {"id": "oi_expert_ds_02", "name": "动态树LCT", "level": 8, "keywords": ["LCT", "Link-Cut Tree"]},
+            {"id": "oi_expert_ds_03", "name": "可持久化数据结构", "level": 8, "keywords": ["可持久化线段树", "主席树"]},
+            {"id": "oi_expert_ds_04", "name": "平衡树", "level": 8, "keywords": ["Splay", "Treap", "红黑树"]}
+          ]
+        },
+        "expert_algo": {
+          "name": "专家级算法",
+          "topics": [
+            {"id": "oi_expert_algo_01", "name": "AC自动机", "level": 8, "keywords": ["AC自动机", "多模式匹配"]},
+            {"id": "oi_expert_algo_02", "name": "后缀数组", "level": 8, "keywords": ["后缀数组", "SA"]},
+            {"id": "oi_expert_algo_03", "name": "后缀自动机", "level": 10, "keywords": ["SAM", "后缀自动机"]},
+            {"id": "oi_expert_algo_04", "name": "网络流", "level": 8, "keywords": ["最大流", "最小割", "Dinic", "EK"]},
+            {"id": "oi_expert_algo_05", "name": "二分图匹配", "level": 8, "keywords": ["匈牙利算法", "KM算法"]},
+            {"id": "oi_expert_algo_06", "name": "2-SAT", "level": 8, "keywords": ["2-SAT", "可满足性"]}
+          ]
+        },
+        "expert_math": {
+          "name": "专家级数学",
+          "topics": [
+            {"id": "oi_expert_math_01", "name": "原根与BSGS", "level": 8, "keywords": ["原根", "BSGS", "离散对数"]},
+            {"id": "oi_expert_math_02", "name": "群论", "level": 9, "keywords": ["群", "置换群", "循环群"]},
+            {"id": "oi_expert_math_03", "name": "母函数", "level": 9, "keywords": ["母函数", "生成函数"]},
+            {"id": "oi_expert_math_04", "name": "FFT/NTT", "level": 10, "keywords": ["快速傅里叶变换", "数论变换"]},
+            {"id": "oi_expert_math_05", "name": "计算几何", "level": 8, "keywords": ["凸包", "半平面交", "旋转卡壳"]},
+            {"id": "oi_expert_math_06", "name": "博弈论", "level": 9, "keywords": ["Nim博弈", "SG函数"]}
+          ]
+        }
+      }
+    }
+  }
+}

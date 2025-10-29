@@ -1,0 +1,189 @@
+{
+  "name": "XCPC知识图谱",
+  "description": "ICPC/CCPC大学生程序设计竞赛知识体系",
+  "levels": {
+    "basic": {
+      "name": "基础级",
+      "difficulty": [1, 2, 3],
+      "categories": {
+        "language": {
+          "name": "编程语言基础",
+          "topics": [
+            {"id": "xcpc_lang_01", "name": "C++基础语法", "level": 1, "keywords": ["iostream", "vector", "string", "基础IO"]},
+            {"id": "xcpc_lang_02", "name": "STL容器", "level": 2, "keywords": ["vector", "set", "map", "queue", "stack", "priority_queue"]},
+            {"id": "xcpc_lang_03", "name": "STL算法", "level": 2, "keywords": ["sort", "lower_bound", "upper_bound", "binary_search"]},
+            {"id": "xcpc_lang_04", "name": "位运算", "level": 2, "keywords": ["按位与", "按位或", "异或", "左移", "右移"]}
+          ]
+        },
+        "basic_algo": {
+          "name": "基础算法",
+          "topics": [
+            {"id": "xcpc_basic_01", "name": "枚举", "level": 1, "keywords": ["暴力枚举", "遍历"]},
+            {"id": "xcpc_basic_02", "name": "模拟", "level": 1, "keywords": ["模拟", "实现"]},
+            {"id": "xcpc_basic_03", "name": "贪心", "level": 2, "keywords": ["贪心", "局部最优"]},
+            {"id": "xcpc_basic_04", "name": "二分", "level": 2, "keywords": ["二分查找", "二分答案"]},
+            {"id": "xcpc_basic_05", "name": "前缀和与差分", "level": 2, "keywords": ["前缀和", "差分", "区间操作"]},
+            {"id": "xcpc_basic_06", "name": "双指针", "level": 2, "keywords": ["双指针", "滑动窗口"]},
+            {"id": "xcpc_basic_07", "name": "排序算法", "level": 2, "keywords": ["快速排序", "归并排序", "计数排序"]}
+          ]
+        },
+        "basic_ds": {
+          "name": "基础数据结构",
+          "topics": [
+            {"id": "xcpc_ds_01", "name": "数组与链表", "level": 1, "keywords": ["数组", "链表", "单链表", "双向链表"]},
+            {"id": "xcpc_ds_02", "name": "栈与队列", "level": 1, "keywords": ["栈", "队列", "单调栈", "单调队列"]},
+            {"id": "xcpc_ds_03", "name": "哈希表", "level": 2, "keywords": ["哈希", "unordered_map", "unordered_set"]},
+            {"id": "xcpc_ds_04", "name": "堆", "level": 2, "keywords": ["堆", "优先队列", "大根堆", "小根堆"]}
+          ]
+        },
+        "basic_search": {
+          "name": "搜索基础",
+          "topics": [
+            {"id": "xcpc_search_01", "name": "DFS深度优先搜索", "level": 2, "keywords": ["DFS", "深搜", "回溯"]},
+            {"id": "xcpc_search_02", "name": "BFS广度优先搜索", "level": 2, "keywords": ["BFS", "广搜", "最短路径"]},
+            {"id": "xcpc_search_03", "name": "搜索剪枝", "level": 3, "keywords": ["剪枝", "优化", "记忆化"]}
+          ]
+        }
+      }
+    },
+    "intermediate": {
+      "name": "进阶级",
+      "difficulty": [4, 5, 6],
+      "categories": {
+        "advanced_ds": {
+          "name": "高级数据结构",
+          "topics": [
+            {"id": "xcpc_adv_ds_01", "name": "并查集", "level": 4, "keywords": ["并查集", "Union-Find", "路径压缩"]},
+            {"id": "xcpc_adv_ds_02", "name": "线段树", "level": 5, "keywords": ["线段树", "区间修改", "懒标记"]},
+            {"id": "xcpc_adv_ds_03", "name": "树状数组", "level": 4, "keywords": ["树状数组", "BIT", "Fenwick"]},
+            {"id": "xcpc_adv_ds_04", "name": "ST表", "level": 5, "keywords": ["ST表", "RMQ", "稀疏表"]},
+            {"id": "xcpc_adv_ds_05", "name": "单调栈与单调队列", "level": 4, "keywords": ["单调栈", "单调队列", "滑动窗口"]},
+            {"id": "xcpc_adv_ds_06", "name": "字典树Trie", "level": 4, "keywords": ["Trie", "字典树", "前缀树"]},
+            {"id": "xcpc_adv_ds_07", "name": "平衡树", "level": 6, "keywords": ["Treap", "Splay", "AVL", "红黑树"]}
+          ]
+        },
+        "graph": {
+          "name": "图论",
+          "topics": [
+            {"id": "xcpc_graph_01", "name": "图的存储", "level": 3, "keywords": ["邻接表", "邻接矩阵", "链式前向星"]},
+            {"id": "xcpc_graph_02", "name": "图的遍历", "level": 3, "keywords": ["DFS遍历", "BFS遍历"]},
+            {"id": "xcpc_graph_03", "name": "拓扑排序", "level": 4, "keywords": ["拓扑排序", "DAG", "入度"]},
+            {"id": "xcpc_graph_04", "name": "最短路算法", "level": 4, "keywords": ["Dijkstra", "Bellman-Ford", "SPFA", "Floyd"]},
+            {"id": "xcpc_graph_05", "name": "最小生成树", "level": 4, "keywords": ["Kruskal", "Prim", "MST"]},
+            {"id": "xcpc_graph_06", "name": "树的直径与重心", "level": 5, "keywords": ["树的直径", "树的重心"]},
+            {"id": "xcpc_graph_07", "name": "LCA最近公共祖先", "level": 5, "keywords": ["LCA", "倍增", "Tarjan"]},
+            {"id": "xcpc_graph_08", "name": "强连通分量", "level": 5, "keywords": ["Tarjan", "Kosaraju", "SCC"]},
+            {"id": "xcpc_graph_09", "name": "双连通分量", "level": 6, "keywords": ["割点", "割边", "桥", "BCC"]},
+            {"id": "xcpc_graph_10", "name": "欧拉回路与欧拉路径", "level": 5, "keywords": ["欧拉回路", "欧拉路径", "Hierholzer"]}
+          ]
+        },
+        "dp": {
+          "name": "动态规划",
+          "topics": [
+            {"id": "xcpc_dp_01", "name": "线性DP", "level": 4, "keywords": ["LIS", "LCS", "最长上升子序列"]},
+            {"id": "xcpc_dp_02", "name": "背包DP", "level": 4, "keywords": ["0-1背包", "完全背包", "多重背包"]},
+            {"id": "xcpc_dp_03", "name": "区间DP", "level": 5, "keywords": ["区间DP", "石子合并"]},
+            {"id": "xcpc_dp_04", "name": "树形DP", "level": 5, "keywords": ["树形DP", "树上背包"]},
+            {"id": "xcpc_dp_05", "name": "状压DP", "level": 5, "keywords": ["状态压缩", "位运算DP", "旅行商问题"]},
+            {"id": "xcpc_dp_06", "name": "数位DP", "level": 5, "keywords": ["数位DP", "数位统计"]},
+            {"id": "xcpc_dp_07", "name": "概率DP", "level": 6, "keywords": ["概率DP", "期望DP"]},
+            {"id": "xcpc_dp_08", "name": "DP优化", "level": 6, "keywords": ["单调队列优化", "斜率优化", "四边形不等式"]}
+          ]
+        },
+        "string": {
+          "name": "字符串算法",
+          "topics": [
+            {"id": "xcpc_string_01", "name": "字符串哈希", "level": 4, "keywords": ["字符串哈希", "Rolling Hash"]},
+            {"id": "xcpc_string_02", "name": "KMP算法", "level": 5, "keywords": ["KMP", "next数组", "模式匹配"]},
+            {"id": "xcpc_string_03", "name": "Manacher算法", "level": 5, "keywords": ["Manacher", "最长回文子串"]},
+            {"id": "xcpc_string_04", "name": "字典树应用", "level": 4, "keywords": ["Trie", "字符串统计"]}
+          ]
+        },
+        "math": {
+          "name": "数学基础",
+          "topics": [
+            {"id": "xcpc_math_01", "name": "快速幂", "level": 3, "keywords": ["快速幂", "幂运算"]},
+            {"id": "xcpc_math_02", "name": "GCD与LCM", "level": 3, "keywords": ["最大公约数", "最小公倍数", "欧几里得算法"]},
+            {"id": "xcpc_math_03", "name": "素数判定", "level": 3, "keywords": ["质数", "素数筛", "埃氏筛"]},
+            {"id": "xcpc_math_04", "name": "组合数学", "level": 4, "keywords": ["组合数", "排列", "卡特兰数"]},
+            {"id": "xcpc_math_05", "name": "矩阵运算", "level": 5, "keywords": ["矩阵乘法", "矩阵快速幂"]},
+            {"id": "xcpc_math_06", "name": "概率论", "level": 5, "keywords": ["概率", "期望", "方差"]}
+          ]
+        }
+      }
+    },
+    "advanced": {
+      "name": "高级",
+      "difficulty": [7, 8, 9, 10],
+      "categories": {
+        "expert_ds": {
+          "name": "专家级数据结构",
+          "topics": [
+            {"id": "xcpc_expert_ds_01", "name": "树链剖分", "level": 7, "keywords": ["树链剖分", "重链", "轻链"]},
+            {"id": "xcpc_expert_ds_02", "name": "Link-Cut Tree", "level": 8, "keywords": ["LCT", "动态树"]},
+            {"id": "xcpc_expert_ds_03", "name": "可持久化数据结构", "level": 7, "keywords": ["可持久化线段树", "主席树", "函数式数据结构"]},
+            {"id": "xcpc_expert_ds_04", "name": "树套树", "level": 8, "keywords": ["线段树套平衡树", "树状数组套主席树"]},
+            {"id": "xcpc_expert_ds_05", "name": "分块", "level": 7, "keywords": ["分块", "值域分块", "序列分块"]},
+            {"id": "xcpc_expert_ds_06", "name": "莫队算法", "level": 7, "keywords": ["莫队", "离线算法"]}
+          ]
+        },
+        "expert_graph": {
+          "name": "高级图论",
+          "topics": [
+            {"id": "xcpc_expert_graph_01", "name": "网络流", "level": 7, "keywords": ["最大流", "最小割", "Dinic", "ISAP"]},
+            {"id": "xcpc_expert_graph_02", "name": "费用流", "level": 8, "keywords": ["最小费用最大流", "MCMF"]},
+            {"id": "xcpc_expert_graph_03", "name": "二分图匹配", "level": 7, "keywords": ["匈牙利算法", "二分图最大匹配"]},
+            {"id": "xcpc_expert_graph_04", "name": "KM算法", "level": 8, "keywords": ["KM", "二分图最优匹配"]},
+            {"id": "xcpc_expert_graph_05", "name": "2-SAT", "level": 7, "keywords": ["2-SAT", "可满足性"]},
+            {"id": "xcpc_expert_graph_06", "name": "支配树", "level": 9, "keywords": ["支配树", "Dominator Tree"]},
+            {"id": "xcpc_expert_graph_07", "name": "最小树形图", "level": 9, "keywords": ["朱刘算法", "有向图生成树"]}
+          ]
+        },
+        "expert_string": {
+          "name": "高级字符串",
+          "topics": [
+            {"id": "xcpc_expert_string_01", "name": "AC自动机", "level": 7, "keywords": ["AC自动机", "多模式匹配", "fail树"]},
+            {"id": "xcpc_expert_string_02", "name": "后缀数组", "level": 8, "keywords": ["后缀数组", "SA", "height数组"]},
+            {"id": "xcpc_expert_string_03", "name": "后缀自动机", "level": 9, "keywords": ["SAM", "后缀自动机"]},
+            {"id": "xcpc_expert_string_04", "name": "回文自动机", "level": 9, "keywords": ["PAM", "回文树"]},
+            {"id": "xcpc_expert_string_05", "name": "后缀树", "level": 9, "keywords": ["后缀树", "Suffix Tree"]}
+          ]
+        },
+        "expert_math": {
+          "name": "高级数学",
+          "topics": [
+            {"id": "xcpc_expert_math_01", "name": "数论进阶", "level": 7, "keywords": ["扩展欧几里得", "中国剩余定理", "逆元"]},
+            {"id": "xcpc_expert_math_02", "name": "线性代数", "level": 7, "keywords": ["高斯消元", "矩阵求逆", "行列式"]},
+            {"id": "xcpc_expert_math_03", "name": "莫比乌斯反演", "level": 8, "keywords": ["莫比乌斯函数", "反演"]},
+            {"id": "xcpc_expert_math_04", "name": "FFT/NTT", "level": 8, "keywords": ["快速傅里叶变换", "数论变换", "多项式"]},
+            {"id": "xcpc_expert_math_05", "name": "生成函数", "level": 8, "keywords": ["母函数", "指数生成函数"]},
+            {"id": "xcpc_expert_math_06", "name": "群论与置换", "level": 9, "keywords": ["Burnside引理", "Polya定理", "置换群"]},
+            {"id": "xcpc_expert_math_07", "name": "博弈论", "level": 7, "keywords": ["Nim游戏", "SG函数", "威佐夫博弈"]},
+            {"id": "xcpc_expert_math_08", "name": "线性规划", "level": 9, "keywords": ["单纯形法", "线性规划"]}
+          ]
+        },
+        "geometry": {
+          "name": "计算几何",
+          "topics": [
+            {"id": "xcpc_geo_01", "name": "几何基础", "level": 6, "keywords": ["点", "向量", "叉积", "点积"]},
+            {"id": "xcpc_geo_02", "name": "凸包", "level": 7, "keywords": ["Graham扫描", "Andrew算法", "凸包"]},
+            {"id": "xcpc_geo_03", "name": "旋转卡壳", "level": 8, "keywords": ["旋转卡壳", "最远点对"]},
+            {"id": "xcpc_geo_04", "name": "半平面交", "level": 8, "keywords": ["半平面交", "多边形核"]},
+            {"id": "xcpc_geo_05", "name": "扫描线", "level": 7, "keywords": ["扫描线", "线段树扫描"]},
+            {"id": "xcpc_geo_06", "name": "三维几何", "level": 9, "keywords": ["三维凸包", "空间几何"]}
+          ]
+        },
+        "misc": {
+          "name": "其他算法",
+          "topics": [
+            {"id": "xcpc_misc_01", "name": "模拟退火", "level": 8, "keywords": ["模拟退火", "随机化"]},
+            {"id": "xcpc_misc_02", "name": "爬山算法", "level": 7, "keywords": ["爬山", "随机爬山"]},
+            {"id": "xcpc_misc_03", "name": "CDQ分治", "level": 8, "keywords": ["CDQ分治", "三维偏序"]},
+            {"id": "xcpc_misc_04", "name": "整体二分", "level": 8, "keywords": ["整体二分", "离线算法"]},
+            {"id": "xcpc_misc_05", "name": "Dancing Links", "level": 9, "keywords": ["DLX", "精确覆盖"]}
+          ]
+        }
+      }
+    }
+  }
+}
